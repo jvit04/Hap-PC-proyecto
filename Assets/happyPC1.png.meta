@@ -1,0 +1,306 @@
+fileFormatVersion: 2
+guid: 9540f32292096db418499975d257203b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5123714161281022446
+    second: happyPC1_0
+  - first:
+      213: -3547111442877254550
+    second: happyPC1_1
+  - first:
+      213: 4323867137849125707
+    second: happyPC1_2
+  - first:
+      213: 8580503302293793365
+    second: happyPC1_3
+  - first:
+      213: 7209929297402785973
+    second: happyPC1_4
+  - first:
+      213: -8668761147291647723
+    second: happyPC1_5
+  - first:
+      213: -8759131456257938676
+    second: happyPC1_6
+  - first:
+      213: -7052184344718940259
+    second: happyPC1_7
+  - first:
+      213: -2797699286534011747
+    second: happyPC1_8
+  - first:
+      213: 5623977303121864762
+    second: happyPC1_9
+  - first:
+      213: -2380193887808010139
+    second: happyPC1_10
+  - first:
+      213: -1029933204024093046
+    second: happyPC1_11
+  - first:
+      213: 6360761854031549958
+    second: happyPC1_12
+  - first:
+      213: -8060907317210671787
+    second: happyPC1_13
+  - first:
+      213: 4918364752987984336
+    second: happyPC1_14
+  - first:
+      213: 7559985930515594393
+    second: happyPC1_15
+  - first:
+      213: -663081659610927841
+    second: happyPC1_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: happyPC1_1
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 67
+        width: 751
+        height: 757
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64f394afe026cec0800000000000000
+      internalID: -3547111442877254550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happyPC1_2
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 37
+        width: 725
+        height: 762
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b6b77c046710c30800000000000000
+      internalID: 4323867137849125707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happyPC1_3
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 64
+        width: 756
+        height: 767
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55aa94fba42141770800000000000000
+      internalID: 8580503302293793365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happyPC1_5
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 56
+        width: 625
+        height: 772
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51149f46aaf52b780800000000000000
+      internalID: -8668761147291647723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happyPC1_6
+      rect:
+        serializedVersion: 2
+        x: 3525
+        y: 52
+        width: 633
+        height: 757
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0babc03950517680800000000000000
+      internalID: -8759131456257938676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happyPC1_8
+      rect:
+        serializedVersion: 2
+        x: 4311
+        y: 58
+        width: 739
+        height: 760
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94c6cd52539c29d0800000000000000
+      internalID: -2797699286534011747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 43d2abc7bafbf7044a96bcb36bdff01a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      happyPC1_1: -3547111442877254550
+      happyPC1_2: 4323867137849125707
+      happyPC1_3: 8580503302293793365
+      happyPC1_5: -8668761147291647723
+      happyPC1_6: -8759131456257938676
+      happyPC1_8: -2797699286534011747
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

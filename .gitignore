@@ -1,0 +1,48 @@
+# ==========================================
+# Unity - Carpetas Temporales y de Construcción
+# ==========================================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset Store cache
+/[Aa]sset[Ss]tore[Tt]ools*
+
+# ==========================================
+# Archivos de Proyectos e IDEs (Visual Studio / VS Code / Rider)
+# ==========================================
+# VS Code
+.vscode/
+
+# Visual Studio / MonoDevelop
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# JetBrains Rider
+.idea/
+*.sln.docstates
+
+# ==========================================
+# Archivos del Sistema Operativo
+# ==========================================
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Thumbs.db
