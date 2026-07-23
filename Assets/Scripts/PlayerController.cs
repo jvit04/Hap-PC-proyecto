@@ -12,6 +12,10 @@ public class PlayerController : MonoBehaviour
 
     private Rigidbody2D myrigidbody2D;
     private SpriteRenderer mySpriteRenderer;
+    
+    //Referencia al Animator
+    private Animator myAnimator;
+
     //public GameObject Bullet;
     //public GameManager myGameManager;
 
@@ -19,7 +23,12 @@ public class PlayerController : MonoBehaviour
     {
         myrigidbody2D = GetComponent<Rigidbody2D>();
         mySpriteRenderer = GetComponent<SpriteRenderer>();
+
+       //Se guarda el componente Animator
+        myAnimator = GetComponent<Animator>();
+
         StartCoroutine(WalkCoroutine()); 
+
       // myGameManager = FindObjectOfType<GameManager>();
     }
 
@@ -32,24 +41,38 @@ public class PlayerController : MonoBehaviour
         }
         myrigidbody2D.linearVelocity = new Vector2(playerSpeed, myrigidbody2D.linearVelocity.y);
         
+        //Controlar la animación según el salto
+        //Si la velcidad vertical (Y) no es cercana a 0, está en el aire
+        bool isAirbone = Mathf.Abs(myrigidbody2D.linearVelocity.y) > 0.1f;
+
+        if (myAnimator !=null){
+            myAnimator.SetBool("isJumping",isAirbone);
+        }
+
+    }
+
         //if(Input.GetKeyDown(KeyCode.E))
         //{
           // Instantiate(Bullet, transform.position, Quaternion.identity);
         //}
-    }
-
-    // CORREGIDO: Se escribió correctamente 'WalkCoroutine'
     IEnumerator WalkCoroutine()
     {
         while (true)
         {
             yield return new WaitForSeconds(0.05f);
-            mySpriteRenderer.sprite = mySprites[index];
-            index++;
-            
-            if (index == 6)
-            {
-                index = 0;
+
+            //Concidiconal para saber si esta saltando
+            bool isAirborne = Mathf.Abs(myrigidbody2D.linearVelocity.y) > 0.1f;
+
+            if(!isAirborne && mySprites !=null && mySprites.Length>0)
+            { 
+                mySpriteRenderer.sprite = mySprites[index];
+                index++;
+                
+                if (index == 6)
+                {
+                    index = 0;
+                }
             }
         }
     }

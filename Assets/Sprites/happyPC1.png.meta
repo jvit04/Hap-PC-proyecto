@@ -1,58 +1,25 @@
 fileFormatVersion: 2
-guid: fbded040796e14c45834df91ce86f266
+guid: 9540f32292096db418499975d257203b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5707059666737917798
-    second: saltoHappyPC_0
+      213: -5123714161281022446
+    second: happyPC1_0
   - first:
-      213: -7341832820301461319
-    second: saltoHappyPC_1
+      213: -3547111442877254550
+    second: happyPC1_1
   - first:
-      213: -604569504130265891
-    second: saltoHappyPC_2
+      213: 4323867137849125707
+    second: happyPC1_2
   - first:
-      213: 3061443413947255916
-    second: saltoHappyPC_3
+      213: 8580503302293793365
+    second: happyPC1_3
   - first:
-      213: -6611388597096110641
-    second: saltoHappyPC_4
+      213: 7209929297402785973
+    second: happyPC1_4
   - first:
-      213: 8583006716392080297
-    second: saltoHappyPC_5
-  - first:
-      213: 7953961665161250304
-    second: saltoHappyPC_6
-  - first:
-      213: -5936729523357423446
-    second: saltoHappyPC_7
-  - first:
-      213: -2925998703818479001
-    second: saltoHappyPC_8
-  - first:
-      213: 5041202738420546782
-    second: saltoHappyPC_9
-  - first:
-      213: 3733963947421852044
-    second: saltoHappyPC_10
-  - first:
-      213: -3283503477987357581
-    second: saltoHappyPC_11
-  - first:
-      213: 8161658616675249392
-    second: saltoHappyPC_12
-  - first:
-      213: 7540183212650458045
-    second: saltoHappyPC_13
-  - first:
-      213: -8649085105836339895
-    second: saltoHappyPC_14
-  - first:
-      213: -673698189768681892
-    second: saltoHappyPC_15
-  - first:
-      213: 1296155069553033278
-    second: saltoHappyPC_16
+      213: -8668761147291647723
+    second: happyPC1_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -148,133 +115,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: saltoHappyPC_0
+      name: happyPC1_0
       rect:
         serializedVersion: 2
-        x: 58
-        y: 40
-        width: 697
+        x: 60
+        y: 83
+        width: 715
+        height: 741
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216c43eed19e4e8b0800000000000000
+      internalID: -5123714161281022446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happyPC1_1
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 50
+        width: 710
+        height: 749
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64f394afe026cec0800000000000000
+      internalID: -3547111442877254550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happyPC1_2
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 136
+        width: 747
+        height: 695
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b6b77c046710c30800000000000000
+      internalID: 4323867137849125707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happyPC1_3
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 66
+        width: 625
+        height: 762
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55aa94fba42141770800000000000000
+      internalID: 8580503302293793365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happyPC1_4
+      rect:
+        serializedVersion: 2
+        x: 3525
+        y: 56
+        width: 633
+        height: 753
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0ff530f70de0460800000000000000
+      internalID: 7209929297402785973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happyPC1_5
+      rect:
+        serializedVersion: 2
+        x: 4339
+        y: 76
+        width: 704
         height: 742
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a90902c68737cc0b0800000000000000
-      internalID: -5707059666737917798
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: saltoHappyPC_1
-      rect:
-        serializedVersion: 2
-        x: 923
-        y: 74
-        width: 698
-        height: 748
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9b880a9d2f19c1a90800000000000000
-      internalID: -7341832820301461319
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: saltoHappyPC_2
-      rect:
-        serializedVersion: 2
-        x: 1785
-        y: 63
-        width: 620
-        height: 784
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ddc08483d332c97f0800000000000000
-      internalID: -604569504130265891
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: saltoHappyPC_3
-      rect:
-        serializedVersion: 2
-        x: 2561
-        y: 53
-        width: 693
-        height: 675
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c6c0944909e6c7a20800000000000000
-      internalID: 3061443413947255916
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: saltoHappyPC_4
-      rect:
-        serializedVersion: 2
-        x: 3472
-        y: 48
-        width: 624
-        height: 733
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fc5a40e7911af34a0800000000000000
-      internalID: -6611388597096110641
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: saltoHappyPC_5
-      rect:
-        serializedVersion: 2
-        x: 4285
-        y: 52
-        width: 679
-        height: 669
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9a387534227fc1770800000000000000
-      internalID: 8583006716392080297
+      spriteID: 51149f46aaf52b780800000000000000
+      internalID: -8668761147291647723
       vertices: []
       indices: 
       edges: []
@@ -283,7 +250,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: cafa990ca6903294a93f536a870580f0
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -292,8 +259,7 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable:
-      saltoHappyPC_17: -909230378
+    nameFileIdTable: {}
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
