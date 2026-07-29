@@ -7,6 +7,9 @@ TagManager:
   - Plataforma1
   - coin
   - enemy
+  - ItemGood
+  - ItemBad
+  - DeathZone
   layers:
   - Default
   - TransparentFX
@@ -14,8 +17,8 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
+  - Player
+  - Bullet
   - 
   - 
   - 
@@ -41,8 +44,14 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Background
+    uniqueID: 50149475
+    locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: 
+    uniqueID: 3135654667
     locked: 0
   m_RenderingLayers:
   - Default

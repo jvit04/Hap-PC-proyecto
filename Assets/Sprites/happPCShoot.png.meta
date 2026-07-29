@@ -17,6 +17,36 @@ TextureImporter:
   - first:
       213: 4109392262508212326
     second: happPCShoot_4
+  - first:
+      213: -1045235351040739405
+    second: happPCShoot_5
+  - first:
+      213: -6774948634940457718
+    second: happPCShoot_6
+  - first:
+      213: 4471647473714820409
+    second: happPCShoot_7
+  - first:
+      213: 455195537755580215
+    second: happPCShoot_8
+  - first:
+      213: -4047648151983024012
+    second: happPCShoot_9
+  - first:
+      213: -7277574137384050941
+    second: happPCShoot_10
+  - first:
+      213: -7189196195090523376
+    second: happPCShoot_11
+  - first:
+      213: 1451675749885695056
+    second: happPCShoot_12
+  - first:
+      213: -6072858844841170108
+    second: happPCShoot_13
+  - first:
+      213: -9114716228853847940
+    second: happPCShoot_14
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -63,7 +93,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 38
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -115,20 +145,20 @@ TextureImporter:
       name: happPCShoot_0
       rect:
         serializedVersion: 2
-        x: 364
-        y: 910
-        width: 856
-        height: 727
+        x: 0
+        y: 588
+        width: 445
+        height: 294
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e764a4247b6a8e170800000000000000
-      internalID: 8207993626904118910
+      spriteID: 9944a74b2856d7846a36efe14b033a3b
+      internalID: -2127536851
       vertices: []
       indices: 
       edges: []
@@ -137,20 +167,42 @@ TextureImporter:
       name: happPCShoot_1
       rect:
         serializedVersion: 2
-        x: 1730
-        y: 956
-        width: 1224
-        height: 703
+        x: 445
+        y: 588
+        width: 445
+        height: 294
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c03676734f1bb630800000000000000
-      internalID: 3943780273303728324
+      spriteID: 79a0ae88619fe5a4fb368a9e74a2d5db
+      internalID: 243072169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happPCShoot_2
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 588
+        width: 445
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e390fc469d0ffe4797628b92bd00864
+      internalID: -1008157647
       vertices: []
       indices: 
       edges: []
@@ -159,20 +211,20 @@ TextureImporter:
       name: happPCShoot_3
       rect:
         serializedVersion: 2
-        x: 382
-        y: 107
-        width: 659
-        height: 717
+        x: 1335
+        y: 588
+        width: 445
+        height: 294
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 515100659fcb4cfb0800000000000000
-      internalID: -4628366737954302699
+      spriteID: 06b77a747ec4f9f47bcf7310fcc83c19
+      internalID: -66578253
       vertices: []
       indices: 
       edges: []
@@ -181,20 +233,174 @@ TextureImporter:
       name: happPCShoot_4
       rect:
         serializedVersion: 2
-        x: 1643
-        y: 106
-        width: 1079
-        height: 743
+        x: 0
+        y: 294
+        width: 445
+        height: 294
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6607a818d7e770930800000000000000
-      internalID: 4109392262508212326
+      spriteID: 7a342cf55b3f8be4fbc8e32a07a34352
+      internalID: -1540045499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happPCShoot_5
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 294
+        width: 445
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9431bfb5ab64a31448e81877102cdc4e
+      internalID: 347456794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happPCShoot_6
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 294
+        width: 445
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44beb1cda1c509d4f8cc6d002ac22dbb
+      internalID: 881245287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happPCShoot_7
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 294
+        width: 445
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03eb890f3353e68498d3fcd1d5ad72c9
+      internalID: 1564942795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happPCShoot_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 445
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e3189e6890d91f48a0dd377f0eb0cad
+      internalID: -1445362750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happPCShoot_9
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 0
+        width: 445
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15a4b91965187dd4c84b57a509f712a6
+      internalID: -136653705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happPCShoot_10
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 0
+        width: 445
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4edd4defcdcc6644a5ed79e2c6b09a3
+      internalID: -1831874598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: happPCShoot_11
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 0
+        width: 445
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91a8fcc39216d5841a776978e57b24a7
+      internalID: 2105038439
       vertices: []
       indices: 
       edges: []
@@ -203,7 +409,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 883d7bd83dd00a145af4493ea2eb4477
+    spriteID: 1800fabe1a4b5224d82dcb43155d9903
     internalID: 0
     vertices: []
     indices: 
@@ -213,10 +419,18 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      happPCShoot_0: 8207993626904118910
-      happPCShoot_1: 3943780273303728324
-      happPCShoot_3: -4628366737954302699
-      happPCShoot_4: 4109392262508212326
+      happPCShoot_0: -2127536851
+      happPCShoot_1: 243072169
+      happPCShoot_10: -1831874598
+      happPCShoot_11: 2105038439
+      happPCShoot_2: -1008157647
+      happPCShoot_3: -66578253
+      happPCShoot_4: -1540045499
+      happPCShoot_5: 347456794
+      happPCShoot_6: 881245287
+      happPCShoot_7: 1564942795
+      happPCShoot_8: -1445362750
+      happPCShoot_9: -136653705
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

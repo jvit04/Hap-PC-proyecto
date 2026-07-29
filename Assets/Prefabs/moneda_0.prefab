@@ -10,9 +10,11 @@ GameObject:
   m_Component:
   - component: {fileID: 5335016767552273591}
   - component: {fileID: 5249231841817522333}
+  - component: {fileID: 8086487369837715282}
+  - component: {fileID: 4722553084176544356}
   m_Layer: 0
   m_Name: moneda_0
-  m_TagString: Untagged
+  m_TagString: ItemGood
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -27,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.25, y: 0.25, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -87,3 +89,65 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!58 &8086487369837715282
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6192209555291161662}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 1.13
+--- !u!114 &4722553084176544356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6192209555291161662}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1af05ad6c3bf58245bb7ca597148d39c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mySprites:
+  - {fileID: 5488370903067918852, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: -6679190857508394308, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: -7263633614568196999, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: 2456662904135563056, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: 5175656239873947675, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: 1052346054738742686, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: 79618935146921326, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: -1512601941558971486, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: 7914206343384406028, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: -4143599948490285723, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: 4354493238100942323, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  - {fileID: 538896117095204722, guid: f8e9978312d209c4caeb7a6275718156, type: 3}
+  frameRate: 0.08

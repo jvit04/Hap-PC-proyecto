@@ -15,10 +15,17 @@ public class PlayerController : MonoBehaviour
     
     //Referencia al Animator
     private Animator myAnimator;
+    public GameObject Bullet;
+   public GameManager myGameManager;
+   public Transform bulletSpawnPoint;
 
-    //public GameObject Bullet;
-    //public GameManager myGameManager;
-
+   //Variables para que deje de saltar infinitamente
+   public Transform groundCheck;
+   public float groundCheckRadius = 0.2f;
+   public LayerMask groundLayer;
+   private bool isGrounded;
+   private bool isShooting;
+ 
     void Start()
     {
         myrigidbody2D = GetComponent<Rigidbody2D>();
@@ -29,13 +36,17 @@ public class PlayerController : MonoBehaviour
 
         StartCoroutine(WalkCoroutine()); 
 
-      // myGameManager = FindObjectOfType<GameManager>();
+      myGameManager = FindObjectOfType<GameManager>();
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Space))
+        if(groundCheck !=null)
+        {
+            isGrounded = Physics2D.OverlapCircle(groundCheck.position,groundCheckRadius, groundLayer);
+        }
+        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
             myrigidbody2D.linearVelocity = new Vector2(myrigidbody2D.linearVelocity.x, playerJumpForce);
         }
@@ -43,18 +54,32 @@ public class PlayerController : MonoBehaviour
         
         //Controlar la animación según el salto
         //Si la velcidad vertical (Y) no es cercana a 0, está en el aire
-        bool isAirbone = Mathf.Abs(myrigidbody2D.linearVelocity.y) > 0.1f;
-
+        bool isAirbone =! isGrounded;
         if (myAnimator !=null){
             myAnimator.SetBool("isJumping",isAirbone);
         }
+        if(Input.GetKeyDown(KeyCode.E))
+        {
+           Instantiate(Bullet, bulletSpawnPoint.position, bulletSpawnPoint.rotation);
+        }
+
+        if(myAnimator != null)
+        {
+            myAnimator.SetTrigger("Shoot");
+        }
+        
+        StartCoroutine(ShootTimer());
 
     }
 
-        //if(Input.GetKeyDown(KeyCode.E))
-        //{
-          // Instantiate(Bullet, transform.position, Quaternion.identity);
-        //}
+    IEnumerator ShootTimer()
+    {
+        isShooting = true;
+        yield return new WaitForSeconds(0.25f);
+        isShooting = false;
+    }
+
+
     IEnumerator WalkCoroutine()
     {
         while (true)
@@ -75,5 +100,28 @@ public class PlayerController : MonoBehaviour
                 }
             }
         }
+    }
+
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("ItemGood"))
+        {
+            Destroy(collision.gameObject);
+            myGameManager.AddScore();
+        }
+        else if (collision.CompareTag("ItemBad"))
+        {
+            Destroy(collision.gameObject);
+            PlayerDeath();
+        }
+        else if(collision.CompareTag("DeathZone"))
+        {
+            PlayerDeath();
+        }
+    }
+
+    void PlayerDeath()
+    {
+        SceneManager.LoadScene("SampleScene");
     }
 }
