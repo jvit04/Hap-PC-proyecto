@@ -179,6 +179,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plataforma_0 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 7571947868853546833, guid: 92d98647a90ae9d4da168f03888a2539, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -707,6 +711,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plataforma_0 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 7571947868853546833, guid: 92d98647a90ae9d4da168f03888a2539, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1051,7 +1059,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d8bc46aca703cd74586c0b27e2daf4e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerJumpForce: 21
+  playerJumpForce: 18
   playerSpeed: 5
   mySprites:
   - {fileID: -5123714161281022446, guid: 9540f32292096db418499975d257203b, type: 3}
@@ -1062,7 +1070,12 @@ MonoBehaviour:
   - {fileID: -8668761147291647723, guid: 9540f32292096db418499975d257203b, type: 3}
   Bullet: {fileID: 5505565898394202133, guid: 735b09013a847694a875949fe0a71157, type: 3}
   myGameManager: {fileID: 0}
-  bulletSpawnPoint: {fileID: 0}
+  bulletSpawnPoint: {fileID: 1969235729}
+  groundCheck: {fileID: 2022688132}
+  groundCheckRadius: 0.2
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
 --- !u!50 &738131875
 Rigidbody2D:
   serializedVersion: 5
@@ -1196,6 +1209,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1969235729}
+  - {fileID: 2022688132}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!95 &738131879
@@ -1280,6 +1294,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plataforma_0 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7571947868853546833, guid: 92d98647a90ae9d4da168f03888a2539, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1319,7 +1337,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -318.2, y: 154}
+  m_AnchoredPosition: {x: -193, y: 130}
   m_SizeDelta: {x: 195.61, y: 28.03}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &963651646
@@ -1585,6 +1603,10 @@ PrefabInstance:
     - target: {fileID: 7571947868853546833, guid: 92d98647a90ae9d4da168f03888a2539, type: 3}
       propertyPath: m_Name
       value: Plataforma_0 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7571947868853546833, guid: 92d98647a90ae9d4da168f03888a2539, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2258,6 +2280,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 738131878}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2022688131
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2022688132}
+  m_Layer: 3
+  m_Name: GroundCheck
+  m_TagString: Untagged
+  m_Icon: {fileID: 7250588514170254948, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2022688132
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2022688131}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.08, y: -3.23, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 738131878}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &529049395371939382
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2462,11 +2515,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4958280778656738060, guid: 38ff52051d2fdaf41a18d1072d594268, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 318.7
+      value: 184
       objectReference: {fileID: 0}
     - target: {fileID: 4958280778656738060, guid: 38ff52051d2fdaf41a18d1072d594268, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 146.4
+      value: 119
       objectReference: {fileID: 0}
     - target: {fileID: 4958280778656738060, guid: 38ff52051d2fdaf41a18d1072d594268, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2548,6 +2601,10 @@ PrefabInstance:
     - target: {fileID: 7571947868853546833, guid: 92d98647a90ae9d4da168f03888a2539, type: 3}
       propertyPath: m_Name
       value: Plataforma_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7571947868853546833, guid: 92d98647a90ae9d4da168f03888a2539, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
