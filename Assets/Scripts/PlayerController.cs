@@ -61,6 +61,7 @@ public class PlayerController : MonoBehaviour
         if(Input.GetKeyDown(KeyCode.E))
         {
            Instantiate(Bullet, bulletSpawnPoint.position, bulletSpawnPoint.rotation);
+           StartCoroutine(ShootTimer());
         }
 
         if(myAnimator != null)
@@ -68,7 +69,7 @@ public class PlayerController : MonoBehaviour
             myAnimator.SetTrigger("Shoot");
         }
         
-        StartCoroutine(ShootTimer());
+        
 
     }
 
